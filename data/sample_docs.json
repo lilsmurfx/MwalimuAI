@@ -1,0 +1,34 @@
+[
+  {
+    "id": "g2_math_addition",
+    "grade": 2,
+    "subject": "Math",
+    "topic": "Addition within 100",
+    "competencies": [
+      "Add 2-digit numbers",
+      "Use place value"
+    ],
+    "text": "Addition within 100: Teach students to add two-digit numbers using place value. Example: 34 + 27 = 61."
+  },
+  {
+    "id": "g3_english_reading",
+    "grade": 3,
+    "subject": "English",
+    "topic": "Reading comprehension - short stories",
+    "competencies": [
+      "Identify main idea",
+      "Answer literal questions"
+    ],
+    "text": "Short stories: Use short stories to practice reading comprehension. Teach main idea and sequence."
+  },
+  {
+    "id": "g4_swahili_vocabulary",
+    "grade": 4,
+    "subject": "Swahili",
+    "topic": "Family vocabulary",
+    "competencies": [
+      "Use family words in sentences"
+    ],
+    "text": "Family vocabulary: mama (mother), baba (father), kaka (brother), dada (sister)."
+  }
+]
